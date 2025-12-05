@@ -1,0 +1,20 @@
+{
+  "name": "cafeteria",
+  "version": "1.0.0",
+  "description": "API REST de Cafetería Nanacao",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node index.js",
+    "test": "jest --verbose"
+  },
+  "keywords": ["api", "express", "cafeteria"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "jest": "^30.0.4",
+    "supertest": "^7.1.0"
+  }
+}
